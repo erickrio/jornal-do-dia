@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:fad1fa71-abcb-44d1-9515-926fe3ce41e1",
-    "updateDate": "2026-12-30T10:02:16Z",
-    "titleText": "Jornal do Dia — quarta-feira, 30 de dezembro de 2026",
-    "mainText": "Jornal do Dia — quarta-feira, 30 de dezembro de 2026",
+    "uid": "urn:uuid:4a3eb188-4ec5-4fcb-9267-04fde08a5a29",
+    "updateDate": "2026-12-30T19:23:22Z",
+    "titleText": "Jornal da Tarde — quarta-feira, 30 de dezembro de 2026",
+    "mainText": "Jornal da Tarde — quarta-feira, 30 de dezembro de 2026",
     "streamUrl": "https://erickrio.github.io/jornal-do-dia/edicao.mp3",
     "redirectionUrl": "https://erickrio.github.io/jornal-do-dia"
   }
