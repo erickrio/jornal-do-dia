@@ -1,9 +1,9 @@
 [
   {
-    "uid": "urn:uuid:c3f41195-0b75-4e7a-94c0-1765bce926a8",
-    "updateDate": "2026-12-31T10:02:24Z",
-    "titleText": "Jornal do Dia — quinta-feira, 31 de dezembro de 2026",
-    "mainText": "Jornal do Dia — quinta-feira, 31 de dezembro de 2026",
+    "uid": "urn:uuid:945d2da2-8bb3-4de8-977b-e508307afaaf",
+    "updateDate": "2027-01-01T10:11:39Z",
+    "titleText": "Jornal do Dia — 1º de janeiro de 2027",
+    "mainText": "Jornal do Dia — 1º de janeiro de 2027",
     "streamUrl": "https://erickrio.github.io/jornal-do-dia/edicao.mp3",
     "redirectionUrl": "https://erickrio.github.io/jornal-do-dia"
   }
